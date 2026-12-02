@@ -1,39 +1,15 @@
 # The Levee Event Review — Phase 2.2
 
-Generated: 2026-11-29 18:23 UTC
+Generated: 2026-12-02 07:22 UTC
 
-- Total candidates: **21**
-- New leads requiring verification: **17**
+- Total candidates: **18**
+- New leads requiring verification: **15**
 - Possible changes: **2**
-- Likely duplicates: **2**
-- Source errors: **1**
+- Likely duplicates: **1**
+- Source errors: **2**
 
 ## New candidates — verify location and details
 
-- **2026-11-30 — Food for the Hungry Drive Begins Today at all PLMVKC Branches**
-  - Source: Public Library Adults Calendar
-  - Event: https://www.knox.net/calendar.html
-  - Venue: All PLMVKC Branches
-  - Time: All day
-  - **Location not yet verified; do not publish without checking the source.**
-- **2026-12-01 — Adult Craft: Bow Making and Gift Wrapping**
-  - Source: Public Library Adults Calendar
-  - Event: https://www.knox.net/calendar.html
-  - Venue: Public Library of Mount Vernon & Knox County, 201 N Mulberry St, Mt Vernon, OH 43050, USA
-  - Time: 11:00 AM
-  - **Location not yet verified; do not publish without checking the source.**
-- **2026-12-01 — Adult Craft: Bow Making and Gift Wrapping**
-  - Source: Public Library Adults Calendar
-  - Event: https://www.knox.net/calendar.html
-  - Venue: Public Library of Mount Vernon & Knox County, 201 N Mulberry St, Mt Vernon, OH 43050, USA
-  - Time: 6:00 PM
-  - **Location not yet verified; do not publish without checking the source.**
-- **2026-12-01 — Food for the Hungry Drive Begins Today at all PLMVKC Branches**
-  - Source: Public Library Adults Calendar
-  - Event: https://www.knox.net/calendar.html
-  - Venue: All PLMVKC Branches
-  - Time: All day
-  - **Location not yet verified; do not publish without checking the source.**
 - **2026-12-02 — Food for the Hungry Drive Begins Today at all PLMVKC Branches**
   - Source: Public Library Adults Calendar
   - Event: https://www.knox.net/calendar.html
@@ -76,9 +52,17 @@ Generated: 2026-11-29 18:23 UTC
   - Source: Knox County Chamber
   - Event: https://business.knoxchamber.com/events/details/animal-adaptations-in-the-age-of-dinosaurs-and-today-12197
   - **Location not yet verified; do not publish without checking the source.**
+- **2026-12-05 — Bfec S Annual Reindeer 5K Run**
+  - Source: Knox County Chamber
+  - Event: https://business.knoxchamber.com/events/details/bfec-s-annual-reindeer-5k-run-12200
+  - **Location not yet verified; do not publish without checking the source.**
 - **2026-12-05 — Extreme Giants**
   - Source: Knox County Chamber
   - Event: https://business.knoxchamber.com/events/details/extreme-giants-12196
+  - **Location not yet verified; do not publish without checking the source.**
+- **2026-12-05 — Fourth Annual Village Lights**
+  - Source: Knox County Chamber
+  - Event: https://business.knoxchamber.com/events/details/fourth-annual-village-lights-12203
   - **Location not yet verified; do not publish without checking the source.**
 - **2026-12-09 — Library System Closes Early**
   - Source: Public Library Adults Calendar
@@ -121,14 +105,10 @@ Generated: 2026-11-29 18:23 UTC
 
 ## Likely duplicates — do not republish
 
-- **2026-11-29 — Magic Commander Open Play**
+- **2026-12-06 — Magic Commander Open Play**
   - Source: Knox County Chamber
-  - Event: https://business.knoxchamber.com/events/details/magic-commander-open-play-11-29-2026-11062
+  - Event: https://business.knoxchamber.com/events/details/magic-commander-open-play-12-06-2026-11063
   - Possible match: Magic Commander Open Play (score 1.0)
-- **2026-11-30 — Lighting Of Public Square**
-  - Source: Knox County Chamber
-  - Event: https://business.knoxchamber.com/events/details/lighting-of-public-square-12172
-  - Possible match: Lighting of Public Square (score 1.0)
 
 ## Held events — awaiting further review
 
@@ -136,6 +116,7 @@ Generated: 2026-11-29 18:23 UTC
 
 ## Source errors
 
+- **Mount Vernon City Schools:** HTTPError: HTTP Error 403: Forbidden
 - **Paragraphs Bookstore:** HTTPError: HTTP Error 403: Forbidden
 
 ---
