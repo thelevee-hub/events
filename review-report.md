@@ -1,20 +1,24 @@
 # The Levee Event Review — Phase 2.2
 
-Generated: 2026-12-04 07:01 UTC
+Generated: 2026-12-05 18:30 UTC
 
-- Total candidates: **6**
-- New leads requiring verification: **4**
+- Total candidates: **7**
+- New leads requiring verification: **5**
 - Possible changes: **2**
 - Likely duplicates: **0**
 - Source errors: **3**
 
 ## New candidates — verify location and details
 
-- **2026-12-04 — Food for the Hungry Drive Begins Today at all PLMVKC Branches**
+- **2026-12-08 — Busy**
   - Source: Public Library Adults Calendar
   - Event: https://www.knox.net/calendar.html
-  - Venue: All PLMVKC Branches
-  - Time: All day
+  - Time: 11:00 AM
+  - **Location not yet verified; do not publish without checking the source.**
+- **2026-12-09 — Danville Public Library Will Close Early at 4:00 p.m.**
+  - Source: Public Library Adults Calendar
+  - Event: https://www.knox.net/calendar.html
+  - Time: 4:00 PM
   - **Location not yet verified; do not publish without checking the source.**
 - **2026-12-16 — Write Your Novel Community-Led Writing Workshop**
   - Source: Public Library Adults Calendar
