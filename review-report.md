@@ -1,20 +1,15 @@
 # The Levee Event Review — Phase 2.2
 
-Generated: 2026-12-07 23:27 UTC
+Generated: 2026-12-10 00:26 UTC
 
-- Total candidates: **7**
-- New leads requiring verification: **5**
+- Total candidates: **6**
+- New leads requiring verification: **4**
 - Possible changes: **2**
 - Likely duplicates: **0**
 - Source errors: **3**
 
 ## New candidates — verify location and details
 
-- **2026-12-08 — Busy**
-  - Source: Public Library Adults Calendar
-  - Event: https://www.knox.net/calendar.html
-  - Time: 11:00 AM
-  - **Location not yet verified; do not publish without checking the source.**
 - **2026-12-09 — Danville Public Library Will Close Early at 4:00 p.m.**
   - Source: Public Library Adults Calendar
   - Event: https://www.knox.net/calendar.html
