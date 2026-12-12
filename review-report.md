@@ -1,20 +1,15 @@
 # The Levee Event Review — Phase 2.2
 
-Generated: 2026-12-10 00:26 UTC
+Generated: 2026-12-12 02:57 UTC
 
-- Total candidates: **6**
-- New leads requiring verification: **4**
-- Possible changes: **2**
+- Total candidates: **4**
+- New leads requiring verification: **3**
+- Possible changes: **1**
 - Likely duplicates: **0**
 - Source errors: **3**
 
 ## New candidates — verify location and details
 
-- **2026-12-09 — Danville Public Library Will Close Early at 4:00 p.m.**
-  - Source: Public Library Adults Calendar
-  - Event: https://www.knox.net/calendar.html
-  - Time: 4:00 PM
-  - **Location not yet verified; do not publish without checking the source.**
 - **2026-12-16 — Write Your Novel Community-Led Writing Workshop**
   - Source: Public Library Adults Calendar
   - Event: https://www.knox.net/calendar.html
@@ -35,12 +30,6 @@ Generated: 2026-12-10 00:26 UTC
 
 ## Possible existing events or changes
 
-- **2026-12-10 — Knox County Conversations December Edition**
-  - Source: Public Library Adults Calendar
-  - Event: https://www.knox.net/calendar.html
-  - Possible match: Knox County Conversations: Ohio Serves (score 0.734)
-  - Venue: Public Library of Mount Vernon & Knox County, 201 N Mulberry St, Mt Vernon, OH 43050, USA
-  - Time: 12:00 PM
 - **2026-12-21 — Nonfiction Book Discussion- Read Any Book**
   - Source: Public Library Adults Calendar
   - Event: https://www.knox.net/calendar.html
