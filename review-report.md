@@ -1,21 +1,15 @@
 # The Levee Event Review — Phase 2.2
 
-Generated: 2026-12-16 04:35 UTC
+Generated: 2026-12-17 16:09 UTC
 
-- Total candidates: **4**
-- New leads requiring verification: **3**
-- Possible changes: **1**
+- Total candidates: **8**
+- New leads requiring verification: **6**
+- Possible changes: **2**
 - Likely duplicates: **0**
 - Source errors: **3**
 
 ## New candidates — verify location and details
 
-- **2026-12-16 — Write Your Novel Community-Led Writing Workshop**
-  - Source: Public Library Adults Calendar
-  - Event: https://www.knox.net/calendar.html
-  - Venue: Public Library of Mount Vernon & Knox County, 201 N Mulberry St, Mt Vernon, OH 43050, USA
-  - Time: 6:00 PM
-  - **Location not yet verified; do not publish without checking the source.**
 - **2026-12-17 — Adult Craft and Conversation**
   - Source: Public Library Adults Calendar
   - Event: https://www.knox.net/calendar.html
@@ -27,6 +21,30 @@ Generated: 2026-12-16 04:35 UTC
   - Event: https://www.knox.net/calendar.html
   - Time: 4:00 PM
   - **Location not yet verified; do not publish without checking the source.**
+- **2027-01-05 — Red Cross Blood Drive**
+  - Source: Public Library Adults Calendar
+  - Event: https://www.knox.net/calendar.html
+  - Venue: Public Library of Mount Vernon & Knox County, 201 N Mulberry St, Mt Vernon, OH 43050, USA
+  - Time: 10:30 AM
+  - **Location not yet verified; do not publish without checking the source.**
+- **2027-01-06 — Adult Board Games and Euchre Day**
+  - Source: Public Library Adults Calendar
+  - Event: https://www.knox.net/calendar.html
+  - Venue: Public Library of Mount Vernon & Knox County, 201 N Mulberry St, Mt Vernon, OH 43050, USA
+  - Time: 1:00 PM
+  - **Location not yet verified; do not publish without checking the source.**
+- **2027-01-27 — Movie Night at Main: Groundhog Day**
+  - Source: Public Library Adults Calendar
+  - Event: https://www.knox.net/calendar.html
+  - Venue: Public Library of Mount Vernon & Knox County, 201 N Mulberry St, Mt Vernon, OH 43050, USA
+  - Time: 6:30 PM
+  - **Location not yet verified; do not publish without checking the source.**
+- **2027-02-02 — Adult Board Game and Euchre Day**
+  - Source: Public Library Adults Calendar
+  - Event: https://www.knox.net/calendar.html
+  - Venue: Public Library of Mount Vernon & Knox County, 201 N Mulberry St, Mt Vernon, OH 43050, USA
+  - Time: 1:00 PM
+  - **Location not yet verified; do not publish without checking the source.**
 
 ## Possible existing events or changes
 
@@ -34,6 +52,12 @@ Generated: 2026-12-16 04:35 UTC
   - Source: Public Library Adults Calendar
   - Event: https://www.knox.net/calendar.html
   - Possible match: Nonfiction Book Discussion: Grunt by Mary Roach (score 0.744)
+  - Venue: Public Library of Mount Vernon & Knox County, 201 N Mulberry St, Mt Vernon, OH 43050, USA
+  - Time: 6:30 PM
+- **2027-01-25 — Nonfiction Book Discussion: H is for Hawk**
+  - Source: Public Library Adults Calendar
+  - Event: https://www.knox.net/calendar.html
+  - Possible match: Nonfiction Book Discussion: All the Living and the Dead (score 0.723)
   - Venue: Public Library of Mount Vernon & Knox County, 201 N Mulberry St, Mt Vernon, OH 43050, USA
   - Time: 6:30 PM
 
