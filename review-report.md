@@ -1,6 +1,6 @@
 # The Levee Event Review — Phase 2.2
 
-Generated: 2026-12-17 16:09 UTC
+Generated: 2026-12-19 15:15 UTC
 
 - Total candidates: **8**
 - New leads requiring verification: **6**
@@ -10,12 +10,6 @@ Generated: 2026-12-17 16:09 UTC
 
 ## New candidates — verify location and details
 
-- **2026-12-17 — Adult Craft and Conversation**
-  - Source: Public Library Adults Calendar
-  - Event: https://www.knox.net/calendar.html
-  - Venue: Public Library of Mount Vernon & Knox County, 201 N Mulberry St, Mt Vernon, OH 43050, USA
-  - Time: 3:00 PM
-  - **Location not yet verified; do not publish without checking the source.**
 - **2026-12-31 — Library System Closing Early at 4 p.m.**
   - Source: Public Library Adults Calendar
   - Event: https://www.knox.net/calendar.html
@@ -32,6 +26,12 @@ Generated: 2026-12-17 16:09 UTC
   - Event: https://www.knox.net/calendar.html
   - Venue: Public Library of Mount Vernon & Knox County, 201 N Mulberry St, Mt Vernon, OH 43050, USA
   - Time: 1:00 PM
+  - **Location not yet verified; do not publish without checking the source.**
+- **2027-01-21 — Knox County Conversations: Entertainment Before the Internet**
+  - Source: Public Library Adults Calendar
+  - Event: https://www.knox.net/calendar.html
+  - Venue: Public Library of Mount Vernon & Knox County, 201 N Mulberry St, Mt Vernon, OH 43050, USA
+  - Time: 12:00 PM
   - **Location not yet verified; do not publish without checking the source.**
 - **2027-01-27 — Movie Night at Main: Groundhog Day**
   - Source: Public Library Adults Calendar
