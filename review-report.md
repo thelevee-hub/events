@@ -1,9 +1,9 @@
 # The Levee Event Review — Phase 2.2
 
-Generated: 2026-12-19 15:15 UTC
+Generated: 2026-12-21 19:36 UTC
 
-- Total candidates: **8**
-- New leads requiring verification: **6**
+- Total candidates: **9**
+- New leads requiring verification: **7**
 - Possible changes: **2**
 - Likely duplicates: **0**
 - Source errors: **3**
@@ -44,6 +44,12 @@ Generated: 2026-12-19 15:15 UTC
   - Event: https://www.knox.net/calendar.html
   - Venue: Public Library of Mount Vernon & Knox County, 201 N Mulberry St, Mt Vernon, OH 43050, USA
   - Time: 1:00 PM
+  - **Location not yet verified; do not publish without checking the source.**
+- **2027-02-10 — Movie Night at Main- When Harry Met Sally**
+  - Source: Public Library Adults Calendar
+  - Event: https://www.knox.net/calendar.html
+  - Venue: Public Library of Mount Vernon & Knox County, 201 N Mulberry St, Mt Vernon, OH 43050, USA
+  - Time: 6:30 PM
   - **Location not yet verified; do not publish without checking the source.**
 
 ## Possible existing events or changes
