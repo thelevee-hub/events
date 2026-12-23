@@ -1,10 +1,10 @@
 # The Levee Event Review — Phase 2.2
 
-Generated: 2026-12-21 19:36 UTC
+Generated: 2026-12-23 16:55 UTC
 
-- Total candidates: **9**
+- Total candidates: **8**
 - New leads requiring verification: **7**
-- Possible changes: **2**
+- Possible changes: **1**
 - Likely duplicates: **0**
 - Source errors: **3**
 
@@ -54,12 +54,6 @@ Generated: 2026-12-21 19:36 UTC
 
 ## Possible existing events or changes
 
-- **2026-12-21 — Nonfiction Book Discussion- Read Any Book**
-  - Source: Public Library Adults Calendar
-  - Event: https://www.knox.net/calendar.html
-  - Possible match: Nonfiction Book Discussion: Grunt by Mary Roach (score 0.744)
-  - Venue: Public Library of Mount Vernon & Knox County, 201 N Mulberry St, Mt Vernon, OH 43050, USA
-  - Time: 6:30 PM
 - **2027-01-25 — Nonfiction Book Discussion: H is for Hawk**
   - Source: Public Library Adults Calendar
   - Event: https://www.knox.net/calendar.html
