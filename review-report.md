@@ -1,12 +1,12 @@
 # The Levee Event Review — Phase 2.2
 
-Generated: 2026-12-25 16:56 UTC
+Generated: 2026-12-27 16:43 UTC
 
 - Total candidates: **8**
 - New leads requiring verification: **7**
 - Possible changes: **1**
 - Likely duplicates: **0**
-- Source errors: **3**
+- Source errors: **4**
 
 ## New candidates — verify location and details
 
@@ -72,6 +72,7 @@ Generated: 2026-12-25 16:56 UTC
 ## Source errors
 
 - **Mount Vernon City Schools:** HTTPError: HTTP Error 403: Forbidden
+- **The Woodward Opera House:** HTTPError: HTTP Error 403: Forbidden
 - **Knox County Chamber:** HTTPError: HTTP Error 403: Forbidden
 - **Paragraphs Bookstore:** HTTPError: HTTP Error 403: Forbidden
 
