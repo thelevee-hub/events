@@ -1,20 +1,15 @@
 # The Levee Event Review — Phase 2.2
 
-Generated: 2026-12-31 17:36 UTC
+Generated: 2027-01-01 17:48 UTC
 
-- Total candidates: **8**
-- New leads requiring verification: **7**
+- Total candidates: **7**
+- New leads requiring verification: **6**
 - Possible changes: **1**
 - Likely duplicates: **0**
 - Source errors: **3**
 
 ## New candidates — verify location and details
 
-- **2026-12-31 — Library System Closing Early at 4 p.m.**
-  - Source: Public Library Adults Calendar
-  - Event: https://www.knox.net/calendar.html
-  - Time: 4:00 PM
-  - **Location not yet verified; do not publish without checking the source.**
 - **2027-01-05 — Red Cross Blood Drive**
   - Source: Public Library Adults Calendar
   - Event: https://www.knox.net/calendar.html
